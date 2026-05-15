@@ -1,0 +1,100 @@
+.audit-wrapper {
+    background: var(--bg-card);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.audit-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.audit-table thead tr {
+    background: #f8fafc;
+    border-bottom: 2px solid var(--border);
+}
+
+.audit-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--text-faint);
+    text-transform: uppercase;
+}
+
+.audit-table td {
+    padding: 12px 16px;
+    font-size: 14px;
+    color: var(--text-body);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.audit-table tbody tr {
+    transition: background 0.15s;
+}
+
+.audit-table tbody tr:hover {
+    background: #f5f3ff;
+}
+
+.audit-table__by {
+    font-weight: 700;
+}
+
+.audit-table__target {
+    color: var(--text-muted);
+}
+
+.audit-table__time {
+    font-size: 12px;
+    color: var(--text-faint);
+}
+
+.action-chip {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.audit-empty {
+    text-align: center;
+    padding: 48px;
+    color: var(--text-faint);
+}
+
+body.dark .audit-wrapper {
+    background: #1e293b;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+}
+
+body.dark .audit-table thead tr,
+body.dark .audit-table tbody tr {
+    background: linear-gradient(#272541, #05052E);
+    color: #a5b4fc;
+    border: none;
+}
+
+body.dark .audit-table tbody tr:hover {
+    background: linear-gradient(#1f2937, #0f172a);
+}
+
+body.dark .audit-table td {
+    color: #a5b4fc;
+    border-bottom: 1px solid #334155;
+}
+
+body.dark .audit-table__target {
+    color: #94a3b8;
+}
+
+body.dark .audit-table__time {
+    color: #94a3b8;
+}
+
+body.dark .action-chip {
+    background-color: #05966933;
+    color: #22c55e;
+}
